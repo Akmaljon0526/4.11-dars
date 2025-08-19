@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title></title>
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+</head>
+<body class="bg-gray-900 text-white font-sans">
+
+  <header class="bg-gray-800 px-4 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold">Portfolio</h1>
+    <nav class="hidden md:flex space-x-6">
+      <a href="#" class="hover:text-teal-400">Home</a>
+      <a href="#" class="hover:text-teal-400">About</a>
+      <a href="#" class="hover:text-teal-400">Services</a>
+      <a href="#" class="hover:text-teal-400">Portfolio</a>
+      <a href="#" class="hover:text-teal-400">Contact</a>
+    </nav>
+  </header>
+
+  <section class="text-center py-10 px-4">
+    <h2 class="text-3xl md:text-4xl font-bold">Hello It's Me</h2>
+    <h3 class="text-2xl mt-2 text-teal-400">John Kendric</h3>
+    <p class="max-w-xl mx-auto mt-4 text-gray-300">And I'm a Frontend Developer specializing in beautiful and responsive web design.</p>
+    <div class="mt-6 space-x-4">
+      <button class="bg-teal-500 px-4 py-2 rounded hover:bg-teal-600">Download CV</button>
+      <button class="border border-teal-500 px-4 py-2 rounded hover:bg-teal-500">Hire Me</button>
+    </div>
+    <div class="mt-8 flex justify-center">
+      <img src="https://via.placeholder.com/200x250" alt="John Kendric" class="rounded-xl">
+    </div>
+  </section>
+
+  <section class="bg-gray-800 py-10 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-10">Our <span class="text-teal-400">Services</span></h2>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <div class="bg-gray-700 p-6 rounded shadow hover:shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">Web Development</h3>
+        <p class="text-gray-300 mb-4">Modern and responsive websites using HTML, CSS, JS and Tailwind CSS.</p>
+        <button class="text-teal-400 underline">Read More</button>
+      </div>
+      <div class="bg-gray-700 p-6 rounded shadow hover:shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">Graphic Design</h3>
+        <p class="text-gray-300 mb-4">Creative designs for branding, UI/UX, and social media.</p>
+        <button class="text-teal-400 underline">Read More</button>
+      </div>
+      <div class="bg-gray-700 p-6 rounded shadow hover:shadow-lg">
+        <h3 class="text-xl font-semibold mb-2">Digital Marketing</h3>
+        <p class="text-gray-300 mb-4">Social media, SEO, and online marketing strategies.</p>
+        <button class="text-teal-400 underline">Read More</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-10 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-10">Latest <span class="text-teal-400">Project</span></h2>
+    <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6 max-w-6xl mx-auto">
+      <img src="https://via.placeholder.com/300x200" alt="Project" class="rounded shadow">
+      <img src="https://via.placeholder.com/300x200" alt="Project" class="rounded shadow">
+      <img src="https://via.placeholder.com/300x200" alt="Project" class="rounded shadow">
+      <img src="https://via.placeholder.com/300x200" alt="Project" class="rounded shadow">
+      <img src="https://via.placeholder.com/300x200" alt="Project" class="rounded shadow">
+      <img src="https://via.placeholder.com/300x200" alt="Project" class="rounded shadow">
+    </div>
+  </section>
+
+  <section class="bg-gray-800 py-10 px-4 text-center">
+    <h2 class="text-3xl font-bold mb-10">Contact <span class="text-teal-400">Me!</span></h2>
+    <form class="max-w-3xl mx-auto grid grid-cols-1 md:grid-cols-2 gap-4">
+      <input type="text" placeholder="Your Name" class="p-3 rounded bg-gray-700 placeholder-gray-400 text-white">
+      <input type="email" placeholder="Your Email" class="p-3 rounded bg-gray-700 placeholder-gray-400 text-white">
+      <input type="text" placeholder="Phone Number" class="p-3 rounded bg-gray-700 placeholder-gray-400 text-white">
+      <input type="text" placeholder="Subject" class="p-3 rounded bg-gray-700 placeholder-gray-400 text-white">
+      <textarea placeholder="Your Message" class="p-3 rounded bg-gray-700 placeholder-gray-400 text-white md:col-span-2 h-32"></textarea>
+      <button type="submit" class="bg-teal-500 hover:bg-teal-600 text-white py-2 px-4 rounded md:col-span-2">Send Message</button>
+    </form>
+  </section>
+
+  <footer class="bg-gray-900 text-center text-gray-400 py-6">
+    &copy; 2025 John Kendric. All rights reserved.
+  </footer>
+
+</body>
+</html>
